@@ -74,13 +74,13 @@ The `PORT` environment variable is automatically injected by Railway. Virtual th
 
 Switch to the [coalescex-demo](https://github.com/gajjela521/coalescex-demo) repo to see the same app with CoalesceX added — 3 lines of code, 98% backend load reduction.
 
-The library: [github.com/gajjela521/CoalesceX](https://github.com/gajjela521/CoalesceX) · [Maven Central](https://central.sonatype.com/artifact/io.github.gajjela521/coalescex)
+The library: [github.com/gajjela521/CoalesceX](https://github.com/gajjela521/CoalesceX) · [Maven Central](https://central.sonatype.com/artifact/io.coalescex/coalescex)
 
 ```xml
 <dependency>
-    <groupId>io.github.gajjela521</groupId>
+    <groupId>io.github.coalescex</groupId>
     <artifactId>coalescex</artifactId>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
 </dependency>
 ```
 
